@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — Simple Theater</title>
+<meta name="description" content="Help with Simple Theater, and how to get in touch.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Support</h1>
+  <p class="lede">Simple Theater</p>
+  <nav><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a></nav>
+</header>
+
+<p>Email <a href="mailto:ArosemenaApps@gmail.com">ArosemenaApps@gmail.com</a>. Telling me which
+device, which iOS version, and which Plex Media Server version you are on usually saves a
+round trip. Settings → Diagnostics → Export Diagnostics produces a file with no titles,
+addresses, or credentials in it that you can attach.</p>
+
+<h2>Common questions</h2>
+
+<h3>The app says a library is not shared with this account.</h3>
+<p>Simple Theater shows exactly what Plex shares with the signed-in account. If a library is
+missing, the server owner needs to share it with you in Plex; the app cannot see or request
+anything beyond that.</p>
+
+<h3>Why is my item playing as a "conversion"?</h3>
+<p>Your server decides how each file reaches your device: Direct Play when the file is
+something the device plays natively, Direct Stream when only the container needs changing,
+and a conversion otherwise. Playback Info (the ⓘ button in the player) shows which one is in
+use and why. Choosing "Original" under More → Quality asks for Direct Play whenever the
+server allows it.</p>
+
+<h3>Downloads say Plex does not allow it.</h3>
+<p>The server owner controls whether a shared library may be downloaded. Unlock Downloads
+adds the download feature to the app; it cannot grant a permission your server has not
+given you.</p>
+
+<h3>I bought Unlock Downloads on another device.</h3>
+<p>Settings → Account → Restore Purchases. Purchases belong to your App Store account, not
+to your Plex account.</p>
+
+<h3>The app asked about the local network.</h3>
+<p>When your server is on the same network, connecting directly is faster and more private
+than going through the internet. If you decline, the app uses the remote route Plex
+provides when one is available.</p>
+
+<h3>How do I remove everything?</h3>
+<p>Settings → Account → Sign Out removes your Plex sign-in and keeps downloaded files;
+removing downloads is a separate, explicit choice under Downloads. Settings → Reset App
+returns the app to first launch and lists exactly what it removes before doing so.</p>
+
+<footer>
+  <p>Simple Theater is made by Arosemena Apps.
+  <a href="index.html">Home</a> · <a href="privacy.html">Privacy Policy</a></p>
+</footer>
+
+</div>
+</body>
+</html>
